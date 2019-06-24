@@ -41,6 +41,7 @@ This will create database and use to track errors.
 ### 1. Add mount command in routes.rb to mount Specterr Web UI
 
   ```ruby
+  require 'specterr/web'
   mount Specterr::Web => '/specterr'
   ```
 
