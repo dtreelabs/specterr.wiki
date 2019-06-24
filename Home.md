@@ -1,1 +1,36 @@
-Welcome to the specterr wiki!
+The gem can be used with Ruby on Rails application.
+
+# Integrate gem
+
+### 1. Add specterr to your Gemfile:
+
+Since, this gem is still not published and in development phase, it needs to be added via `github` URL.
+
+  ```ruby
+gem "specterr", git: "https://github.com/dtreelabs/specterr.git"
+  ```
+
+### 2. Add database configuration file for database tables used by specterr
+
+  ```bash
+  # config/specterr.yml
+  adapter: mysql2
+  database: <database_name>
+  username: <user_name>
+  password: <password>
+  host: <hostname>
+  port: <port>
+  ```
+
+Restart your server for the configuration to work.
+This will create database and use to track errors.
+
+# Mount Specterr Web UI
+
+### 1. Add mount command in routes.rb to mount Specterr Web UI
+
+  ```ruby
+  mount Specterr::Web => '/specterr'
+  ```
+
+### 2. Restart the server and visit http://localhost:3000/specterr to see errors tracked.
