@@ -7,7 +7,18 @@ The gem can be used with Ruby on Rails application.
 Since, this gem is still not published and in development phase, it needs to be added via `github` URL.
 
   ```ruby
-gem "specterr", git: "https://github.com/dtreelabs/specterr.git"
+  gem "specterr", git: "https://github.com/dtreelabs/specterr.git"
+  ```
+
+For local development just add URL of the repository as given below.
+
+  ```ruby
+  gem 'specterr', path: '/path/to/specterr'
+  ```
+
+Perform bundle install to install the gem.
+  ```ruby
+  bundle install
   ```
 
 ### 2. Add database configuration file for database tables used by specterr
