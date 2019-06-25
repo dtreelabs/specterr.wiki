@@ -21,7 +21,13 @@ Perform bundle install to install the gem.
   bundle install
   ```
 
-### 2. Add database configuration file for database tables used by specterr
+### 2. Run install generator to create specterr database configuration file
+
+  ```ruby
+  bundle exec rails generate specterr
+  ```
+
+This will create file `config/specterr.yml` as given below.
 
   ```bash
   # config/specterr.yml
@@ -33,8 +39,9 @@ Perform bundle install to install the gem.
   port: <port>
   ```
 
+Make necessary credential changes as per your database settings.
 Restart your server for the configuration to work.
-This will create database and use to track errors.
+This will create database and use it to track errors.
 
 # Mount Specterr Web UI
 
