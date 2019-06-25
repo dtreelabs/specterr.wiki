@@ -24,7 +24,7 @@ Perform bundle install to install the gem.
 ### 2. Run install generator to create specterr database configuration file
 
   ```ruby
-  bundle exec rails generate specterr
+  bundle exec rails generate specterr:install
   ```
 
 This will create file `config/specterr.yml` as given below.
@@ -45,11 +45,10 @@ This will create database and use it to track errors.
 
 # Mount Specterr Web UI
 
-### 1. Add mount command in routes.rb to mount Specterr Web UI
+### 1. To mount Specterr web UI, run generator given below.
 
   ```ruby
-  require 'specterr/web'
-  mount Specterr::Web => '/specterr'
+  bundle exec rails generate specterr:mount
   ```
 
 ### 2. Restart the server and visit http://localhost:3000/specterr to see errors tracked.
